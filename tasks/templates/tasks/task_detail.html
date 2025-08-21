@@ -1,0 +1,16 @@
+{% extends 'tasks/base.html' %}
+{% block title %}Task Detail - Task Manager{% endblock %}
+{% block content %}
+
+<div class="card">
+    <div class="card-body">
+        <h3 class="card-title">{{ task.title }}</h3>
+        <p class="card-text">{{ task.description|linebreaks|default:"No description" }}</p>
+        <p><small class="text-muted">Created at: {{ task.created_at|date:"d M Y H:i" }}</small></p>
+
+        <a href="{% url 'task_edit' task.pk %}" class="btn btn-warning">Edit</a>
+        <a href="{% url 'task_list' %}" class="btn btn-secondary">Back to List</a>
+    </div>
+</div>
+
+{% endblock %}

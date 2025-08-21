@@ -1,0 +1,9 @@
+{% extends 'tasks/base.html' %}
+
+{% block content %}
+<div class="text-center">
+    <h1 class="mb-4">Welcome to Task Manager 🚀</h1>
+    <p class="lead">Kelola tugasmu dengan lebih mudah dan terorganisir.</p>
+    <a href="{% url 'task_list' %}" class="btn btn-primary btn-lg mt-3">Lihat Daftar Task</a>
+</div>
+{% endblock %}
